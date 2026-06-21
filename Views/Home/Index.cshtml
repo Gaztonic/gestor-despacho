@@ -1,0 +1,94 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<!-- Hero Section -->
+<div class="hero-section text-center shadow">
+    <h1 class="display-4">
+        <i class="bi bi-truck me-3"></i>Gestor de Despacho de Mercadería
+    </h1>
+    <p class="lead mt-3">Sistema web para la administración de clientes, productos y pedidos</p>
+    <a class="btn btn-light btn-lg mt-3 shadow-sm" asp-controller="Pedidos" asp-action="Create">
+        <i class="bi bi-plus-circle me-2"></i>Crear Nuevo Pedido
+    </a>
+</div>
+
+<!-- Accesos Rápidos -->
+<div class="row g-4 mb-5">
+    <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 text-center p-3">
+            <div class="card-body">
+                <i class="bi bi-people display-5 text-primary mb-3"></i>
+                <h5 class="card-title">Clientes</h5>
+                <p class="card-text text-muted small">ABM de clientes y direcciones.</p>
+                <a asp-controller="Clientes" asp-action="Index" class="btn btn-outline-primary btn-sm">Ir a Clientes</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 text-center p-3">
+            <div class="card-body">
+                <i class="bi bi-box-seam display-5 text-success mb-3"></i>
+                <h5 class="card-title">Productos</h5>
+                <p class="card-text text-muted small">ABM de productos con código único.</p>
+                <a asp-controller="Productos" asp-action="Index" class="btn btn-outline-success btn-sm">Ir a Productos</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 text-center p-3">
+            <div class="card-body">
+                <i class="bi bi-cart3 display-5 text-warning mb-3"></i>
+                <h5 class="card-title">Pedidos</h5>
+                <p class="card-text text-muted small">Crear, confirmar y ver pedidos.</p>
+                <a asp-controller="Pedidos" asp-action="Index" class="btn btn-outline-warning btn-sm">Ir a Pedidos</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 text-center p-3">
+            <div class="card-body">
+                <i class="bi bi-info-circle display-5 text-info mb-3"></i>
+                <h5 class="card-title">Acerca de</h5>
+                <p class="card-text text-muted small">Diagramas del modelo de datos.</p>
+                <a asp-controller="Home" asp-action="AcercaDe" class="btn btn-outline-info btn-sm">Ver Acerca de</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Integrantes -->
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card bg-light border-0">
+            <div class="card-body text-center">
+                <h3 class="card-title mb-4">
+                    <i class="bi bi-mortarboard me-2"></i>Integrantes
+                </h3>
+                <div class="row justify-content-center g-3">
+                    <div class="col-md-4">
+                        <div class="p-2">
+                            <i class="bi bi-person-circle display-6 text-secondary"></i>
+                            <p class="mt-2 mb-0 fw-bold">Integrante 1</p>
+                            <small class="text-muted">Legajo XXXXX</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="p-2">
+                            <i class="bi bi-person-circle display-6 text-secondary"></i>
+                            <p class="mt-2 mb-0 fw-bold">Integrante 2</p>
+                            <small class="text-muted">Legajo XXXXX</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="p-2">
+                            <i class="bi bi-person-circle display-6 text-secondary"></i>
+                            <p class="mt-2 mb-0 fw-bold">Integrante 3</p>
+                            <small class="text-muted">Legajo XXXXX</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

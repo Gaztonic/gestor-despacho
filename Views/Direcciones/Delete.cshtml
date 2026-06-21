@@ -1,0 +1,39 @@
+@model GestionDespacho.Models.Direccion
+
+@{
+    ViewData["Title"] = "Eliminar Dirección";
+}
+
+<h1><i class="bi bi-trash me-2 text-danger"></i>Eliminar Dirección</h1>
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card border-danger">
+            <div class="card-header bg-danger text-white">
+                <i class="bi bi-exclamation-triangle me-2"></i>¿Está seguro de eliminar esta dirección?
+            </div>
+            <div class="card-body">
+                <dl class="row mb-0">
+                    <dt class="col-sm-3">Cliente</dt>
+                    <dd class="col-sm-9">@Model.Cliente?.Nombre</dd>
+                    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Calle)</dt>
+                    <dd class="col-sm-9">@Model.Calle</dd>
+                    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Numero)</dt>
+                    <dd class="col-sm-9">@Model.Numero</dd>
+                    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Ciudad)</dt>
+                    <dd class="col-sm-9">@Model.Ciudad</dd>
+                </dl>
+                <hr />
+                <form asp-action="Delete">
+                    <input type="hidden" asp-for="Id" />
+                    <button type="submit" class="btn btn-danger">
+                        <i class="bi bi-trash me-1"></i>Eliminar
+                    </button>
+                    <a asp-action="Index" class="btn btn-secondary ms-2">
+                        <i class="bi bi-arrow-left me-1"></i>Cancelar
+                    </a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
